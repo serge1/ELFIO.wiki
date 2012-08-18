@@ -1,4 +1,3 @@
-
 ***
 
 **ELFIO** is a small, header only C++ library that provides a simple interface for reading and generating files in ELF binary format.
