@@ -7,7 +7,7 @@ It is used as a standalone library - it is not dependant on any other product or
  
 While the library is easy to use, some basic knowledge of the ELF binary format is required. Such Information can easily be found on the Web.
  
-Current version of **ELFIO** library is 2.1 and it is distributed under [MIT License](http://www.opensource.org/licenses/MIT) conditions.
+Current version of **ELFIO** library is 2.x and it is distributed under [MIT License](http://www.opensource.org/licenses/MIT) conditions.
  
 Note for users of previous library versions 1.0.x: Version 2.x is not source compatible to earlier versions. Transition to the new library interface is straightforward though.
 
